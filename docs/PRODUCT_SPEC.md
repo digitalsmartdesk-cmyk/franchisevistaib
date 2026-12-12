@@ -14,7 +14,7 @@ Business target the product supports: 6 franchise closures a month across four b
 | Brand user | See only leads shared with their brand. Record checklist, decision, comments. Acknowledge duplicates. |
 
 ## Prospect flow
-1. Link such as `/apply/<brand-slug>` (or `?src=` for source tracking: meta, google, portal, referral, whatsapp, expo). Page shows generic wording only. No brand name.
+1. Link such as `/enquiry/<brand-slug>/` (add `?src=` for source tracking: meta, google, portal, referral, whatsapp, expo). Page copy stays generic.
 2. Four steps as in the prototype: about you, investment, readiness, consent and submit. Brand-specific question sets come from configuration.
 3. Phone verified by OTP before submission is accepted.
 4. Thank-you screen. Confirmation by WhatsApp or SMS. No score shown to the prospect.
@@ -78,5 +78,5 @@ Next.js (TypeScript) on Vercel or Netlify with Supabase (Postgres, auth, row-lev
 - Prototype portal stores data in a Claude-only database and needs a login to see the inbox. Prospects cannot submit directly; they send a coded message on WhatsApp which an admin pastes in (format `FV1:` plus URL-safe base64 of a JSON object with fields v, t, name, phone, city, format, budget, funds, timeline, experience, space, notes). The new product replaces this with direct submission, but keep an import path for legacy codes if useful.
 - Phone numbers are format-checked only. OTP is not implemented.
 - Brand tool keeps data per browser, not shared across a team.
-- Only one question set exists (based on one brand's figures).
+- Only one question set exists (based on Samocha figures).
 - No holiday calendar, billing or closure tracking.

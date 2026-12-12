@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex">
+<title>Franchise leads</title>
+<link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+<div class="top"><div class="eb">Franchise leads</div><h1 id="h"></h1><p>Everything you need for franchise enquiries, in one place.</p></div>
+<div class="wrap wide" id="v"></div>
+<script>window.BRAND_SLUG="sanjivani";</script>
+<script src="/assets/brands.js"></script>
+<script src="/assets/common.js"></script>
+<script>
+const v=document.getElementById("v");
+if(!BRAND){invalidLink(v);}else{
+document.title=BRAND.name+" · Franchise leads";document.getElementById("h").textContent=BRAND.name;
+v.append(el("div",{class:"choices"},
+ el("a",{class:"choice",href:"/enquiry/"+BRAND.code+"/"},el("div",{class:"ic",text:"📝"}),el("h2",{text:"Fill an enquiry"}),el("p",{text:"Enter a prospect's details. They are sent to us on WhatsApp."}),el("span",{class:"go",text:"Open the enquiry form →"})),
+ el("a",{class:"choice",href:"/screening/"+BRAND.slug+"/"},el("div",{class:"ic",text:"✅"}),el("h2",{text:"Screen leads"}),el("p",{text:"Paste the enquiries we send you, review them and send your decision back."}),el("span",{class:"go",text:"Open the screening tool →"}))));
+}
+</script>
+</body>
+</html>

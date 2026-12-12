@@ -1,9 +1,31 @@
-Upload these files to the web root of franchisevista-partners.growthoriginator.in:
+FranchiseVista partners site: upload instructions
+=================================================
+Upload everything in this folder to the web root of franchisevista-partners.growthoriginator.in
+(keep the folder structure). No server, database or build step is needed.
 
-  index.html            -> https://franchisevista-partners.growthoriginator.in/            (enquiry form)
-  screening/index.html  -> https://franchisevista-partners.growthoriginator.in/screening/  (brand screening tool)
+Resulting links (one set per brand):
+  /                       plain holding page
+  /samocha/               brand page with two boxes (enquiry, screening)  <- the one link to give brand staff
+  /enquiry/<code>/        enquiry form (sends to WhatsApp). The address uses a random code, not the brand name:
+                            samocha   /enquiry/kt6fcf/
+                            kakas     /enquiry/dh3fkf/
+                            barista   /enquiry/kf3vs8/
+                            sanjivani /enquiry/k564sw/
+  /screening/samocha/     screening tool (brand staff; same pattern for kakas, barista, sanjivani)
 
-Both are plain static pages. No server, database or build step is needed.
+Demo brand (for showing brands the tool): /demolaundry/ , enquiry /enquiry/m7x2qd/ , screening /screening/demolaundry/
 
-WhatsApp number: both pages contain  WA_NUMBER = "916395654707"  near the top of the script.
-Change it in both files if the receiving number changes.
+Give brand staff only the brand page (/samocha/). Give prospects only the /enquiry/<code>/ link.
+
+Settings you may need to change:
+  - WhatsApp number: assets/common.js  ->  WA_NUMBER
+  - Brand details (formats, investment bands, minimum): assets/brands.js
+    Formats and investment bands come from each brand's own document.
+    Still to confirm (marked TODO in the file): Barista's investment figures and minimum (its deck gives none),
+    and whether Kaka's franchise fee is inside or on top of its listed initial investment.
+
+Adding a brand: add an entry (with its own slug and a new random code) to assets/brands.js, run  python3 build.py  and upload the new folders.
+The codes can be changed in assets/brands.js; run build.py again afterwards and delete the old enquiry folders on the host.
+Folder names enquiry, screening and assets are reserved and cannot be brand slugs.
+
+Hosting note: the host must serve a folder's index.html for links ending in "/" (all normal hosts do).

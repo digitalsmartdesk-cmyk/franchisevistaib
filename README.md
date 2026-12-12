@@ -14,4 +14,4 @@ Contents:
 - `docs/PRODUCT_SPEC.md`: product, roles, flows, data model, build order
 - `prototype/`: the two working single-file prototypes
 
-Note: this repo is public, so `docs/BUSINESS_RULES.md` (brand names, success-fee terms, owner contact details) is kept privately outside it rather than committed here.
+Note: this repo is public, so `BUSINESS_RULES.md` (success-fee terms, royalty/franchise-fee figures, owner contact details) is kept privately outside it rather than committed here. Brand names themselves are fine in this repo since they already appear on the live site.
