@@ -1,0 +1,9 @@
+Upload these files to the web root of franchisevista-partners.growthoriginator.in:
+
+  index.html            -> https://franchisevista-partners.growthoriginator.in/            (enquiry form)
+  screening/index.html  -> https://franchisevista-partners.growthoriginator.in/screening/  (brand screening tool)
+
+Both are plain static pages. No server, database or build step is needed.
+
+WhatsApp number: both pages contain  WA_NUMBER = "916395654707"  near the top of the script.
+Change it in both files if the receiving number changes.
