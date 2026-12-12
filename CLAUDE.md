@@ -46,5 +46,8 @@ FranchiseVista (Growth Originator, Mumbai) generates and qualifies franchise inv
 
 ## Open questions for the owner
 1. SMS or WhatsApp OTP provider preference.
-2. Exact formats, minimum investment and territories for Barista, Sanjivani and Kaka's (only Samocha's figures are in the prototype).
+2. Exact formats, minimum investment and territories for the other three brands (only one brand's figures are in the prototype).
 3. Whether brands pay for this service, and how (affects billing scope).
+
+## A note on confidentiality
+This repository is public on GitHub. `docs/BUSINESS_RULES.md` (brand names, success-fee terms, owner contact details) has been removed from version control for that reason and is kept privately outside this repo. Do not add brand names, fee percentages, or contact details back into any file here; keep them in the private copy instead.

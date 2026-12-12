@@ -78,5 +78,5 @@ Next.js (TypeScript) on Vercel or Netlify with Supabase (Postgres, auth, row-lev
 - Prototype portal stores data in a Claude-only database and needs a login to see the inbox. Prospects cannot submit directly; they send a coded message on WhatsApp which an admin pastes in (format `FV1:` plus URL-safe base64 of a JSON object with fields v, t, name, phone, city, format, budget, funds, timeline, experience, space, notes). The new product replaces this with direct submission, but keep an import path for legacy codes if useful.
 - Phone numbers are format-checked only. OTP is not implemented.
 - Brand tool keeps data per browser, not shared across a team.
-- Only one question set exists (based on Samocha figures).
+- Only one question set exists (based on one brand's figures).
 - No holiday calendar, billing or closure tracking.
