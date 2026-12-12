@@ -18,8 +18,8 @@ const v=document.getElementById("v");
 if(!BRAND){invalidLink(v);}else{
 document.title=BRAND.name+" · Franchise leads";document.getElementById("h").textContent=BRAND.name;
 v.append(el("div",{class:"choices"},
- el("a",{class:"choice",href:"/enquiry/"+BRAND.code+"/"},el("div",{class:"ic",text:"📝"}),el("h2",{text:"Fill an enquiry"}),el("p",{text:"Enter a prospect's details. They are sent to us on WhatsApp."}),el("span",{class:"go",text:"Open the enquiry form →"})),
- el("a",{class:"choice",href:"/screening/"+BRAND.slug+"/"},el("div",{class:"ic",text:"✅"}),el("h2",{text:"Screen leads"}),el("p",{text:"Paste the enquiries we send you, review them and send your decision back."}),el("span",{class:"go",text:"Open the screening tool →"}))));
+ el("a",{class:"choice",href:"/enquiry/"+BRAND.code+"/",target:"_blank",rel:"noopener noreferrer"},el("div",{class:"ic",text:"📝"}),el("h2",{text:"Fill an enquiry"}),el("p",{text:"Enter a prospect's details. They are sent to us on WhatsApp."}),el("span",{class:"go",text:"Open the enquiry form →"})),
+ el("a",{class:"choice",href:"/screening/"+BRAND.slug+"/",target:"_blank",rel:"noopener noreferrer"},el("div",{class:"ic",text:"✅"}),el("h2",{text:"Screen leads"}),el("p",{text:"Paste the enquiries we send you, review them and send your decision back."}),el("span",{class:"go",text:"Open the screening tool →"}))));
 }
 </script>
 </body>

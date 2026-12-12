@@ -56,8 +56,8 @@ for s in slugs:
                'if(!BRAND){invalidLink(v);}else{\n'
                'document.title=BRAND.name+" · Franchise leads";document.getElementById("h").textContent=BRAND.name;\n'
                'v.append(el("div",{class:"choices"},\n'
-               ' el("a",{class:"choice",href:"/enquiry/"+BRAND.code+"/"},el("div",{class:"ic",text:"📝"}),el("h2",{text:"Fill an enquiry"}),el("p",{text:"Enter a prospect\'s details. They are sent to us on WhatsApp."}),el("span",{class:"go",text:"Open the enquiry form →"})),\n'
-               ' el("a",{class:"choice",href:"/screening/"+BRAND.slug+"/"},el("div",{class:"ic",text:"✅"}),el("h2",{text:"Screen leads"}),el("p",{text:"Paste the enquiries we send you, review them and send your decision back."}),el("span",{class:"go",text:"Open the screening tool →"}))));\n'
+               ' el("a",{class:"choice",href:"/enquiry/"+BRAND.code+"/",target:"_blank",rel:"noopener noreferrer"},el("div",{class:"ic",text:"📝"}),el("h2",{text:"Fill an enquiry"}),el("p",{text:"Enter a prospect\'s details. They are sent to us on WhatsApp."}),el("span",{class:"go",text:"Open the enquiry form →"})),\n'
+               ' el("a",{class:"choice",href:"/screening/"+BRAND.slug+"/",target:"_blank",rel:"noopener noreferrer"},el("div",{class:"ic",text:"✅"}),el("h2",{text:"Screen leads"}),el("p",{text:"Paste the enquiries we send you, review them and send your decision back."}),el("span",{class:"go",text:"Open the screening tool →"}))));\n'
                '}\n</script>\n</body>\n</html>\n') % s
     write(os.path.join(root, s, "index.html"), head("Franchise leads") + landing)
 
